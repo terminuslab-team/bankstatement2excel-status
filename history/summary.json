@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 497,
-    "timeDay": 0,
-    "timeWeek": 480,
-    "timeMonth": 477,
-    "timeYear": 497,
+    "time": 496,
+    "timeDay": 439,
+    "timeWeek": 474,
+    "timeMonth": 476,
+    "timeYear": 496,
     "dailyMinutesDown": {}
   },
   {
@@ -23,18 +23,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/bankstatement2excel.com.ico",
     "slug": "website",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 484,
-    "timeDay": 93,
-    "timeWeek": 336,
-    "timeMonth": 384,
-    "timeYear": 484,
+    "uptime": "99.57%",
+    "uptimeDay": "79.18%",
+    "uptimeWeek": "97.03%",
+    "uptimeMonth": "99.32%",
+    "uptimeYear": "99.57%",
+    "time": 477,
+    "timeDay": 106,
+    "timeWeek": 309,
+    "timeMonth": 376,
+    "timeYear": 477,
     "dailyMinutesDown": {
-      "2026-12-01": 0
+      "2026-12-01": 300
     }
   },
   {
@@ -43,18 +43,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/bankstatement2excel.com.ico",
     "slug": "converter",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 349,
-    "timeDay": 77,
-    "timeWeek": 292,
-    "timeMonth": 315,
-    "timeYear": 349,
+    "uptime": "99.57%",
+    "uptimeDay": "79.20%",
+    "uptimeWeek": "97.03%",
+    "uptimeMonth": "99.32%",
+    "uptimeYear": "99.57%",
+    "time": 345,
+    "timeDay": 100,
+    "timeWeek": 271,
+    "timeMonth": 309,
+    "timeYear": 345,
     "dailyMinutesDown": {
-      "2026-12-01": 0
+      "2026-12-01": 300
     }
   }
 ]
