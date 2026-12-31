@@ -1,7 +1,7 @@
 url: https://api.bankstatement2excel.com/api/v1/utils/health-check/
 status: up
 code: 200
-responseTime: 543
-lastUpdated: 2026-12-30T03:32:26.427Z
+responseTime: 616
+lastUpdated: 2026-12-31T03:43:16.244Z
 startTime: 2026-10-13T20:45:55.120Z
 generator: Upptime <https://github.com/upptime/upptime>
